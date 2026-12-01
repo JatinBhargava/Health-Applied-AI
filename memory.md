@@ -6,6 +6,7 @@
 - **Frontend:** React (Vite + TypeScript), Tailwind CSS, shadcn/ui, in `frontend/` at the repo root
 - **How we work:** Claude gives the code structure and ticket-style tasks ("Implement X", "Add Y"). It does not write the code. I write the code myself.
 - **Pace:** one step at a time. Finish and verify each ticket before starting the next.
+- **Topic docs:** when a topic or ticket is finished, Claude writes `docs/<TICKET-ID>-<slug>.md` (why we use it, alternatives, commands, interview questions with answers) and adds a link to the "Learning notes" table in `README.md`. Only after that does Claude say the topic is done and give the commit commands.
 
 ---
 
@@ -370,5 +371,6 @@ Rules:
 | 2026-12-01 | Frontend stack chosen | Done | React + Vite + TS, Tailwind, shadcn/ui |
 | 2026-12-01 | FE-01 Scaffold frontend | Deferred | Backend first |
 | 2026-12-01 | BE-01 App factory, config, health endpoint | Assigned | |
-| 2026-12-01 | INFRA-01 docker compose Postgres | Assigned | Uses pgvector image, host port 5433 |
+| 2026-12-01 | INFRA-01 docker compose Postgres | Done | pgvector image, host port 5433; healthy; doc: docs/INFRA-01-docker-compose-postgres.md |
+| 2026-12-01 | SETUP Git, .gitignore, .gitkeep | Done | doc: docs/SETUP-git-and-gitignore.md |
 | 2026-12-01 | BE-06b pgvector vs Qdrant | Added to roadmap | Do after BE-06 |
