@@ -22,7 +22,8 @@ src/data/uploads/*
 !src/data/uploads/.gitkeep
 
 # Trained model files
-artifacts/
+artifacts/*
+!artifacts/.gitkeep
 
 # Tool caches
 .pytest_cache/
