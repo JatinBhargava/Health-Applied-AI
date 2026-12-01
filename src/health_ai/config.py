@@ -1,20 +1,26 @@
 from functools import lru_cache
 from typing import Literal
 
-from pydantic_settings import BaseSettings,SettingsConfigDict
+from pydantic import SecretStr
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
-class DbSetting(BaseSettings):
+
+class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_prefix="",
+        env_prefix="APP_",
         env_file=".env",
         env_file_encoding="utf-8",
         extra="ignore",
     )
 
-    host: str = "localhost"                        # plain string with a default
-    mode: Literal["read", "write"] = "read"        # only these two values allowed
-    echo_sql: bool = False   
+    app_name: str = "Pengunie Health"
+    environment: Literal["dev", "test", "prod"] = "dev"
+    debug: bool = False
+    secret_key: SecretStr
+    api_prefix: str = "/api"
+    database_url: str | None = None
+
 
 @lru_cache
-def get_db_settings() -> DbSetting:
-    return DbSetting()
+def get_settings() -> Settings:
+    return Settings()
