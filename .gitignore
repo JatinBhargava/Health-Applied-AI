@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets (.env.example stays tracked)
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# User-uploaded health documents
+src/data/uploads/*
+!src/data/uploads/.gitkeep
+
+# Trained model files
+artifacts/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
