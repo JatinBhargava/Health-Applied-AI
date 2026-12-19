@@ -370,7 +370,7 @@ Rules:
 | 2026-11-29 | Project memory created | Done | |
 | 2026-12-01 | Frontend stack chosen | Done | React + Vite + TS, Tailwind, shadcn/ui |
 | 2026-12-01 | FE-01 Scaffold frontend | Deferred | Backend first |
-| 2026-12-01 | BE-01 App factory, config, health endpoint | Assigned | |
+| 2026-12-01 | BE-01 App factory, config, health endpoint | Done | `Settings` (APP_ prefix, SecretStr), `create_app`, `GET /api/health` Blueprint + `HealthResponse`, 4 pytest unit tests in src/tests/unit; doc: docs/BE-01-app-factory-config-health.md |
 | 2026-12-01 | INFRA-01 docker compose Postgres | Done | pgvector image, host port 5433; healthy; doc: docs/INFRA-01-docker-compose-postgres.md |
 | 2026-12-01 | SETUP Git, .gitignore, .gitkeep | Done | doc: docs/SETUP-git-and-gitignore.md |
 | 2026-12-01 | BE-06b pgvector vs Qdrant | Added to roadmap | Do after BE-06 |
